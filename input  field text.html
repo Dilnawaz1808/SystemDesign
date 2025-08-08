@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<style>
+    input{
+        transition: width 2s ease-in-out;
+        width: 10%;
+        margin: 8px;
+        border: 2px solid blue;
+        background-color: aqua;
+        color: blue;
+    }
+    input[type="text"]:focus{
+        transition: width 1s ease-in-out;
+        width: 30%;
+        background-color: yellow;
+    }
+    p{
+        width: 250px;
+        height: 65px;
+        padding: 15px;
+        border: 1px solid blueviolet;
+        background-color: aqua;
+        box-shadow: 10px 10px blue;
+    }
+    div.main{
+        margin: 100px;
+
+    }
+    div.a{
+        width: 150px;
+        background-color: yellow;
+        transform: rotate(20deg);
+        border: 2px solid blue;
+    }
+    div.b{
+        width: 150px;
+        background-color: yellow;
+        transform: skewY(20deg);
+
+    }
+    .link{
+        color: green ;
+        text-align: center;
+        text-decoration: underline;
+    }
+    div.square{
+        height: 150px;
+        width: 150px;
+        border: 1px dashed black;
+        margin: auto;
+        background: pink;
+        transition: height 2s,width 2s, background 2s;
+    }
+    div.square:hover{
+        height: 300px;
+        width: 300px;
+        background: black;
+    }
+
+</style>
+<body>
+        <p>
+            this is a paragraph
+        </p>
+        <h1>
+            css transform exapmles
+        </h1>
+        <h2>
+            transform: rotate
+        </h2>
+        <div class="a">hello freinds</div>
+        <br><br>
+        <h2>transform: skewy</h2>
+        <div class="b">Hello freinds</div>
+        <br><br>
+        <h2>transform: scaley</h2>
+        <div class="c">hello freinds</div>
+        <br><br>
+        <h1 class="link">Mouse hover</h1>
+        <div class="square"></div>
+
+
+</body>
+</html>

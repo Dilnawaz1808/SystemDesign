@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock Toggle</title>
+</head>
+<body>
+    <h1 id="h1"></h1><br>
+    <button id="toggleButton" onclick="toggleClock()">Stop Clock</button>
+
+    <script>
+        var myClock = setInterval(showClock, 1000);
+        var isRunning = true;
+
+        function showClock() {
+            var d = new Date();
+            var myTime = d.toLocaleTimeString();
+            document.getElementById('h1').innerHTML = myTime;
+        }
+
+        function toggleClock() {
+            if (isRunning) {
+                clearInterval(myClock);
+                document.getElementById('toggleButton').innerText = 'Resume Clock';
+            } else {
+                myClock = setInterval(showClock, 1000);
+                document.getElementById('toggleButton').innerText = 'Stop Clock';
+            }
+            isRunning = !isRunning;
+
+        }
+
+        str = "Hello";
+        new_str = str.repeat(3);
+        console.log(new_str);
+    </script>
+</body>
+</html>

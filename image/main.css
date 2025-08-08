@@ -1,0 +1,47 @@
+body{
+
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-position: top ;
+
+}
+h1{
+    color: aqua;
+    margin-left: 20px  ;
+}
+.container{
+    
+border: 5px solid blue;
+color: red;
+background-image: url("");
+background-color: aqua;
+background-size: cover;
+width: 580px;
+height: 300px;
+}
+.top-left{
+    position: relative;
+    top: -18px;
+    left: 5px;
+}
+.top-right{
+    position: relative;
+    top: -38px;
+    right:-520px;
+
+}
+.bottom-right{
+    position: relative;
+    bottom: -225px;
+    right: -495px;
+}
+.bottom-left{
+    position: relative;
+    bottom: -280px;
+    left: -0px;
+}
+.centered{
+    position: relative;
+    top: 20%;
+    left: 44%;
+}

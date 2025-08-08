@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <script type="module">
+        import mydata from './data.json' assert { type: 'json' }; // Correct import statement
+        
+        window.onload = () => { // Ensure DOM is loaded
+            let user_check = 'not found'; // Initialize to 'not found'
+
+            for (const u of mydata) {
+                console.log(u.username, u.password); // Fix spelling error
+                if (u.username === "Ram" && u.password === "ram123") { // Fix spelling error
+                    user_check = "found";
+                    break;
+                }
+            }
+            document.getElementById("text").innerText = user_check === "found" ? "Login successful" : "Login Failed"; // Use ternary operator for brevity
+        };
+    </script>
+</head>
+<body>
+    <div id="text">
+        
+    </div> <!-- Add a div to display the message -->
+</body>
+</html>
